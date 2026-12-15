@@ -1,13 +1,11 @@
 # Plan Séville 2027 — app web installable
 
-Ce dossier contient une PWA statique autonome, préparée à partir du plan Excel. Elle conserve les séances cochées dans le navigateur et met les fichiers en cache pour un usage hors connexion après le premier chargement.
+Tableau de bord des kilomètres réellement parcourus, calendrier pour déplacer les séances, et programme complet. Les coches, distances et dates déplacées sont conservées dans le navigateur de l’appareil.
 
-## Installation sur iPhone
+## Garmin Connect
 
-1. Héberger tous les fichiers de ce dossier sur un site HTTPS. Le site doit être servi depuis le même dossier que `index.html`.
-2. Ouvrir l’URL dans Safari sur l’iPhone.
-3. Toucher Partager → Sur l’écran d’accueil, activer « Ouvrir comme app web » si l’option apparaît, puis Ajouter.
+La connexion directe demanderait de gérer une clé personnelle Garmin. Cette version propose plutôt l’import local d’une activité TCX ou GPX : ouvrez la séance concernée et touchez « Importer TCX/GPX ». Le fichier est analysé dans le navigateur et n’est pas envoyé à un serveur. Garmin Connect permet d’exporter des activités en TCX et GPX.
 
-## Confidentialité
+## Installation
 
-Il n’y a aucun compte, serveur de données ni synchronisation. Les coches sont stockées sur l’appareil. Les séances sont intégrées dans le fichier HTML : choisir un hébergement privé si le plan ne doit pas être accessible à toute personne disposant de l’adresse.
+Héberger tous les fichiers sur un site HTTPS, puis ouvrir le site dans Safari sur l’iPhone. Toucher Partager → Sur l’écran d’accueil → activer « Ouvrir comme app web » si l’option apparaît → Ajouter.
